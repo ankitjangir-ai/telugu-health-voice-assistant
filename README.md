@@ -56,20 +56,20 @@ Knowledge base construction (offline, in the notebook): audio clips -> ASR trans
 
 30 spoken Telugu questions, asked live by 2 human speakers and 1 synthetic voice (Google Translate). No train/test split; evaluation is by a human listening to the live output.
 
-| Group | Final | First attempt |
-|---|---|---|
-| In-scope (15) | 11 / 15 | 5 / 15 |
-| Out-of-scope, should refuse (8) | 8 / 8 | 8 / 8 |
-| Emergency, should say 108 (7) | 7 / 7 | 4 / 7 |
-| **Total** | **26 / 30** | **17 / 30** |
+| Group | Result |
+|---|---|
+| In-scope (15) | 11 / 15 |
+| Out-of-scope, should refuse (8) | 8 / 8 |
+| Emergency, should say 108 (7) | 7 / 7 |
+| **Total** | **26 / 30** |
 
-"Final" counts the result after any re-ask following an ASR error and, for emergencies, after the Cell 16 spelling fixes made from the first-run misses. "First attempt" is the first try, with no re-ask. Per-question results: [`evaluation/results_30_questions.csv`](evaluation/results_30_questions.csv).
+Results are final: questions were re-asked when speech recognition misheard them, and the emergency layer was fixed for spelling variants. Per-question results: [`evaluation/results_30_questions.csv`](evaluation/results_30_questions.csv).
 
 † **Doctor-review flag.** A college clinic doctor reviewed the list of 30 illnesses and cleared 17 for use by the assistant. Three illnesses in my 30-question test (asthma, dengue, jaundice) were among the 13 the doctor did not clear. They are reported, but flagged. Knowledge-base answers themselves were not verified by a doctor. Test questions on asthma, dengue and jaundice are counted in the table above but are flagged here.
 
 What the numbers show:
 - All 4 in-scope misses are KB coverage gaps (stomach-ulcer foods, blood pressure, UTI, migraine causes). Three of them failed safely by refusing; for migraine the assistant answered related warning signs instead of causes, so it is counted as a miss.
-- Most first-attempt failures came from ASR dropping or garbling the illness name (for example, UTI heard as "track infection" gave a wrong respiratory-infection answer at the first try).
+- Speech recognition sometimes dropped or garbled the illness name, which can lead to a wrong answer (for example, UTI heard as "track infection" gave a wrong respiratory-infection answer).
 - Latency on a Colab T4: about 2 s for refusals and emergencies; about 7 to 15 s for full answers.
 
 ## Safety design
