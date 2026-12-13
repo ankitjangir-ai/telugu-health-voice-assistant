@@ -1,6 +1,6 @@
 # Telugu Health Voice Assistant
 
-A speech-to-speech health **information** assistant for Telugu, You speak a health question in Telugu, and it answers in Telugu speech, using only a small knowledge base (KB) built from Telugu doctor talks.
+A speech-to-speech health **information** assistant for Telugu, You speak a health question in Telugu, and it answers in Telugu speech, using only a knowledge base (KB) built from Telugu doctor talks.
 
 > **Not medical advice.** The KB was produced by an LLM from YouTube doctor talks. **No doctor has verified it.** This is a research prototype, not a clinical tool.
 
