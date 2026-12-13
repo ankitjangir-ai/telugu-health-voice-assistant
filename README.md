@@ -102,7 +102,7 @@ See [docs/LIMITATIONS.md](docs/LIMITATIONS.md). In short: unverified KB, n=30 au
 
 ## Demo
 
-Video: **https://www.youtube.com/playlist?list=PLczZK5xK1nUc**. Three questions: a malaria-symptoms question (answer), a weather question (refusal), a severe chest-pain statement (108 reply). Screenshots are in `docs/demo_screenshots/`.
+Video: **https://www.youtube.com/playlist?list=PLczZK5xK1nUc**. Three questions: a malaria-symptoms question (answer), a weather question (refusal), a severe chest-pain statement (108 reply). Screenshots are in `docs/images/`.
 
 ## Repository layout
 
@@ -110,7 +110,7 @@ Video: **https://www.youtube.com/playlist?list=PLczZK5xK1nUc**. Three questions:
 notebooks/        1 dataset checks, 2 audio preprocessing, 3 Kaggle filtering and verification, 4 final pipeline
 evaluation/       results_30_questions.csv, results_summary.csv
 doctor_review/    doctor_review_30_illnesses.csv
-docs/             DATA_CARD.md, LIMITATIONS.md, pipeline_diagram.png, demo_screenshots/
+docs/             DATA_CARD.md, LIMITATIONS.md, pipeline_diagram.png, images/
 ```
 
 **Doctor review.** A college clinic doctor reviewed the list of 30 illnesses and cleared 17 for use by the assistant. Three illnesses in my 30-question test (asthma, dengue, jaundice) were among the 13 the doctor did not clear. They are reported, but flagged. Knowledge-base answers themselves were not verified by a doctor. The review is in `doctor_review/` (ticked / not ticked) and covers only the illness list. Kaggle CSVs are not included; see the data card for sources and licences.
