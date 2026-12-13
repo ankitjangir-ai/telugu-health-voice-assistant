@@ -1,0 +1,39 @@
+# Data: never commit (research use only)
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.zip
+transcripts/
+Dataset/
+Outputs/
+archieve_callcenter/
+**/transcripts_raw.csv
+**/transcripts_norm.csv
+**/live_log.csv
+**/demo_candidates.csv
+**/chunks.csv
+**/extraction_raw.jsonl
+**/pairs_filtered.csv
+**/knowledge_base*.json
+**/kaggle_entries.json
+**/knowledge_base_review.csv
+
+# Secrets
+.env
+*.token
+hf_token*
+secrets*
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

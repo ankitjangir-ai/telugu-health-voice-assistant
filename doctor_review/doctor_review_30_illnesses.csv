@@ -1,0 +1,31 @@
+illness,doctor_ok_to_use,always_say_see_doctor,doctor_note,tested_in_30_question_eval,eval_questions,eval_result
+acne,yes,no,,no,,
+allergy,yes,no,,no,,
+arthritis,no,no,,no,,
+bronchial asthma,no,no,,yes,Q12,1/1 pass
+cervical spondylosis,no,no,,no,,
+chicken pox,yes,no,,yes,Q1-3,3/3 pass
+common cold,yes,no,,no,,
+dengue,no,no,,yes,Q9,1/1 pass
+diabetes,no,no,,no,,
+fungal infection,yes,no,,no,,
+gastroenteritis,yes,no,,no,,
+gerd,yes,no,,no,,
+hepatitis a,no,no,,no,,
+hypertension (high blood pressure),yes,no,,yes,Q13,"0/1 (not in KB, refused)"
+hyperthyroidism,no,no,,no,,
+hypoglycemia,no,no,,no,,
+hypothyroidism,no,no,,no,,
+impetigo,yes,no,,no,,
+jaundice,no,no,,yes,Q10,1/1 pass
+malaria,yes,no,,yes,Q4-5,2/2 pass
+migraine,yes,no,,yes,Q11,"partial (right illness, warning signs instead of causes)"
+osteoarthritis,yes,no,,no,,
+peptic ulcer disease,yes,no,,yes,Q6-7,1/2 pass (ulcer foods: not in KB)
+piles (hemorrhoids),no,no,,no,,
+pneumonia,no,no,,no,,
+psoriasis,yes,no,,no,,
+typhoid,yes,no,,yes,Q8,1/1 pass
+urinary tract infection,yes,no,,yes,Q14,"0/1 (not in KB, refused)"
+varicose veins,no,no,,no,,
+vertigo (paroxysmal positional vertigo),yes,no,,no,,
