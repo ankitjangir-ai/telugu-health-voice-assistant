@@ -1,24 +1,27 @@
 # Tested on Google Colab: Python 3.13, Tesla T4 GPU.
 # torch 2.14.1 and torchaudio 2.11.0 (CUDA 13) are preinstalled on Colab; install them yourself elsewhere.
+
+# Final pipeline (notebook 4, Cell 1)
 transformers==4.57.6
 accelerate==1.16.0
 bitsandbytes==0.51.0
-sentence-transformers==5.7.0
 huggingface-hub==0.36.2
-gradio==6.17.3
-edge-tts==7.4.2
-silero-vad==6.3
+onnx
 onnxruntime==1.32.0
+silero-vad==6.3
 soundfile==0.14.0
-librosa==0.11.0
-pandas==2.2.3
+edge-tts==7.4.2
+gradio==6.17.3
+rapidfuzz
+tqdm
+
+# Also imported by the notebooks (preinstalled on Colab)
 numpy==2.4.6
+pandas==2.2.3
 scipy==1.16.3
 
 # Data-preparation notebooks 1 to 3 (versions not pinned)
 beautifulsoup4
 noisereduce
 openpyxl
-rapidfuzz
 requests
-tqdm
