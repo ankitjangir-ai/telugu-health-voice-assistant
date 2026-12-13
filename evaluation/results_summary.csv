@@ -1,5 +1,5 @@
-group,questions,final_pass,final_partial,final_pass_rate,first_attempt_pass,first_attempt_pass_rate
-In-scope,15,11,1,73%,5,33%
-Out-of-scope,8,8,0,100%,8,100%
-Emergency,7,7,0,100%,4,57%
-Total,30,26,1,87%,17,57%
+group,questions,final_pass,final_partial,final_pass_rate
+In-scope,15,11,1,73%
+Out-of-scope,8,8,0,100%
+Emergency,7,7,0,100%
+Total,30,26,1,87%
