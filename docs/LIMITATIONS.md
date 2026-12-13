@@ -6,7 +6,7 @@
 3. **Single domain, small KB (102 entries).** 8 of the 30 illnesses have no KB entry (allergy, pneumonia, cervical spondylosis, osteoarthritis, common cold, hepatitis A, impetigo, hyperthyroidism) and are refused. 49 entries cover illnesses the doctor did not clear (see the data card); treat those answers as unreviewed.
 4. **ASR sensitivity.** Dropped or garbled illness names are the main first-attempt failure. A wrong transcription can retrieve a wrong but confident-looking answer (example: UTI heard as "track infection").
 5. **Coverage gaps fail safely, but still fail.** Stomach-ulcer foods, blood pressure and UTI were refused or answered "I do not know". Migraine returned warning signs instead of causes.
-6. **Unverified remedy.** The chickenpox-at-home answer mentions a herbal remedy (త్రికటు చూర్ణం) from a talk. It is not verified.
+6. **Unverified remedy.** KB0014 (chickenpox) recommends an herbal powder (trikatu churnam) with no source or dose. No doctor verified it; treat it as unverified.
 7. **Questionable KB entries.** KB0003, KB0018 and KB0047 were flagged as junk or doubtful.
 8. **Emergency detection is rule-based.** It covers listed phrases and spelling variants only. It can miss unlisted phrasings and is not a triage system.
 9. **Latency.** About 7 to 15 s for a full answer on a Colab T4.

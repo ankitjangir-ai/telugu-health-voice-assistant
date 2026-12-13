@@ -104,6 +104,13 @@ See [docs/LIMITATIONS.md](docs/LIMITATIONS.md). In short: unverified KB, n=30 au
 
 Video: **https://www.youtube.com/playlist?list=PLczZK5xK1nUc**. Three questions: a malaria-symptoms question (answer), a weather question (refusal), a severe chest-pain statement (108 reply). Screenshots are in `docs/images/`.
 
+
+![Interface](docs/images/01_interface.png)
+
+![Voice query: migraine causes](docs/images/02_voice_query_migraine_causes.png)
+
+![Voice query: breathing emergency, 108 reply](docs/images/03_voice_query_breathing_emergency_108.png)
+
 ## Repository layout
 
 ```
